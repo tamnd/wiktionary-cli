@@ -1,0 +1,10 @@
+title       = "wikt"
+baseURL     = "https://wiktionary-cli.tamnd.com/"
+description = "Look up words in English Wiktionary"
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/wiktionary-cli"
